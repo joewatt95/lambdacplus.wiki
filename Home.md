@@ -1,9 +1,3 @@
 Welcome to the λC+ wiki!
 
-# User documentation
-## Overview and features
-
-
-# Developer documentation
-## Formal Syntax and semantics
-## Overview of source code
+λC+ is a theorem prover based off of the Calculus of Constructions with some additional features. You can encode standard logical connectives and thus prove theorems.

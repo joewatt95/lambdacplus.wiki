@@ -1,17 +1,3 @@
-# Introduction
-λC+ is a proof assistant in which one expresses theorems and proofs by way of the Curry-Howard correspondence.
-This correspondence provides a strong connection between intuitionistic logic and typed lambda calculi, thus enabling interactive
-theorem proving.
-
-Syntactically, λC+ looks and feels a lot like ML-like languages. In particular, it drew heavy inspiration from the 
-[Lean theorem prover](https://leanprover.github.io/).
-
-To operate λC+, one needs to have some understanding of the Curry-Howard correspondence.
-The set of lecture notes by Prof Pfenning, [[1] - [3]](#References), forms
-a good introduction to intuitionistic logic and Curry-Howard.
-For readers who are familiar with the subject matter at hand, it may still be worth going through these notes as the notation and terminology used here will be similar to those found there.
-One thing to note is that we call destructors eliminators instead, to be more in line with most of the literature on typed lambda calculi.
-
 <!--
 Note that the types corresponding to the universal and existential quantifiers in [[3]](#References) are actually _dependent types_.
 Universal quantification is often modeled by the dependent Pi type, which generalizes the simple function type.

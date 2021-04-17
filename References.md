@@ -1,5 +1,0 @@
-1. [Natural deduction](http://www.cs.cmu.edu/~fp/courses/15317-f17/lectures/02-natded.pdf)
-2. [Proofs as programs](http://www.cs.cmu.edu/~fp/courses/15317-f17/lectures/03-pap.pdf)
-3. [Quantification](http://www.cs.cmu.edu/~fp/courses/15317-f17/lectures/06-quant.pdf)
-4. [Connectives in λC+](https://aellym0.github.io/lambdacplus/docs/user/connectives_syntax/connectives_syntax.pdf)
-5. [Intro and elim rules in λC+](https://aellym0.github.io/lambdacplus/docs/user/intro_elim_rules/intro_elim_rules.pdf)

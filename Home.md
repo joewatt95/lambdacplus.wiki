@@ -1,5 +1,7 @@
 Welcome to the λC+ wiki!
 
+You can play with our interpreter [here](https://aellym0.github.io/lambdacplus/webeditor/)!
+
 # For users
 To learn how to use the language, you first need to know something about the Curry-Howard correspondence because 
 λC+ is a proof assistant grounded in this correspondence.

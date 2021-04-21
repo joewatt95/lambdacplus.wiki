@@ -15,4 +15,4 @@ If you're familiar with how to use the language and would like to take a peek at
 underlying theory and semantics, you can head [[here | 3.-Theory-and-language-specification]].
 
 # For developers
-If you're 
+[[This page | 4.-Code]] gives an overview of our project and how to get started with hacking on it.

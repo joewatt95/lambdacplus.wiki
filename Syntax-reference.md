@@ -49,9 +49,3 @@ match := 'match'
 
 var_name := <string>
 ```
-
-# Overview and features
-
-## Top level statements
-
-## Expressions

@@ -1,6 +1,6 @@
 Welcome to the λC+ wiki!
 
-You can play with our interpreter [here](https://aellym0.github.io/lambdacplus/webeditor/)!
+You can play with our interpreter [here](https://joewatt95.github.io/lambdacplus/webeditor/)!
 
 # For users
 To learn how to use the language, you first need to know something about the Curry-Howard correspondence because 
